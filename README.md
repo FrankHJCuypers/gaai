@@ -143,7 +143,7 @@ If the selected APK is a **debug** build type, it will install without questions
 
 ## Install Gaai from IzzyOnDroid
 
-You can install *Gaai* from [IzzyOnDroid](https://apt.izzysoft.de/packages/be.cuypers_ghys.gaai)
+You can install *Gaai* from [IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/be.cuypers_ghys.gaai)
 or your favorite
 [F-Droid client](https://android.izzysoft.de/applists/category/named/apps_markets#group_1181),
 which then also takes care of updates.
