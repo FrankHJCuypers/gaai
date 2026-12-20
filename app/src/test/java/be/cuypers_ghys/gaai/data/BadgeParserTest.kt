@@ -40,7 +40,7 @@ class BadgeParserTest {
     val badge = BadgeParser.parse(lengthUuidArray)
     assertNotNull(badge)
     assertArrayEquals(badge?.uuid, uuidArray)
-    assertEquals(badge?.chargeType, ChargeType.UNKNOWN)
+    assertEquals(ChargeType.UNKNOWN, badge?.chargeType)
   }
 
   @OptIn(ExperimentalStdlibApi::class)
